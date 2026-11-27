@@ -454,27 +454,27 @@ sessionInfo()
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ## [1] cosmosR_1.21.2
+    ## [1] cosmosR_1.23.1
     ## 
     ## loaded via a namespace (and not attached):
-    ##  [1] sass_0.4.10         generics_0.1.4      tidyr_1.3.2        
+    ##  [1] sass_0.5.0          generics_0.1.4      tidyr_1.3.2        
     ##  [4] lpSolve_5.6.23      stringi_1.8.9       lattice_0.23-1     
     ##  [7] hms_1.1.4           digest_0.6.39       magrittr_2.0.5     
     ## [10] evaluate_1.0.5      grid_4.4.1          fastmap_1.2.0      
     ## [13] jsonlite_2.0.0      Matrix_1.7-6        progress_1.2.3     
-    ## [16] purrr_1.2.2         codetools_0.2-20    textshaping_1.0.5  
+    ## [16] purrr_1.2.2         codetools_0.2-20    textshaping_1.1.0  
     ## [19] jquerylib_0.1.4     cli_3.6.6           rlang_1.3.0        
     ## [22] decoupleR_2.10.0    crayon_1.5.3        visNetwork_2.1.4   
-    ## [25] parallelly_1.48.0   bit64_4.8.6         withr_3.0.3        
-    ## [28] cachem_1.1.0        yaml_2.3.12         otel_0.2.0         
+    ## [25] parallelly_1.50.0   bit64_4.8.6         withr_3.0.3        
+    ## [28] cachem_1.1.0        yaml_2.3.12         otel_0.3.0         
     ## [31] tools_4.4.1         parallel_4.4.1      tzdb_0.5.0         
     ## [34] BiocParallel_1.38.0 dplyr_1.2.1         vctrs_0.7.3        
     ## [37] R6_2.6.1            lifecycle_1.0.5     stringr_1.6.0      
     ## [40] bit_4.6.0           fs_2.1.0            htmlwidgets_1.6.4  
     ## [43] vroom_1.7.1         ragg_1.5.2          pkgconfig_2.0.3    
     ## [46] desc_1.4.3          pkgdown_2.2.1       pillar_1.11.1      
-    ## [49] bslib_0.12.0        glue_1.8.1          systemfonts_1.3.2  
-    ## [52] xfun_0.60           tibble_3.3.1        tidyselect_1.2.1   
-    ## [55] knitr_1.51          CARNIVAL_2.14.0     rjson_0.2.23       
-    ## [58] htmltools_0.5.9     igraph_2.3.3        rmarkdown_2.32     
+    ## [49] bslib_0.12.0        glue_1.8.1          systemfonts_1.3.4  
+    ## [52] xfun_0.62           tibble_3.3.1        tidyselect_1.2.1   
+    ## [55] knitr_1.52          CARNIVAL_2.14.0     rjson_0.2.23       
+    ## [58] htmltools_0.5.9     igraph_2.3.4        rmarkdown_2.32     
     ## [61] readr_2.2.0         compiler_4.4.1      prettyunits_1.2.0
